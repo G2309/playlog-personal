@@ -1,0 +1,986 @@
+{
+  "7th-dragon-iii-code-vfd": {
+    "title": "7th Dragon III Code: VFD",
+    "year": 2015,
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zhr.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "7th Dragon III Code: VFD",
+        "year": 2015,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "7th Dragon III Code: VFD - Launch Edition",
+        "year": 2016,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.503
+      }
+    ]
+  },
+  "code-of-princess": {
+    "title": "Code of Princess",
+    "year": 2012,
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1twu.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Code of Princess",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS",
+          "PC (Microsoft Windows)"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Code of Princess EX",
+        "year": 2018,
+        "platforms": [
+          "PC (Microsoft Windows)",
+          "Nintendo Switch"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.409
+      }
+    ]
+  },
+  "mario-kart-7": {
+    "title": "Mario Kart 7",
+    "year": 2011,
+    "genres": [
+      "Racing",
+      "Arcade"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2146.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Mario Kart 7",
+        "year": 2011,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Fawful Mod Mario Kart 7",
+        "year": 2024,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.453
+      },
+      {
+        "title": "Tony Hawk's Underground 2: Wuhu Island from Mario Kart 7",
+        "year": 2018,
+        "platforms": [
+          "PC (Microsoft Windows)"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.2
+      }
+    ]
+  },
+  "smt-strange-journey-redux": {
+    "title": "Shin Megami Tensei: Strange Journey Redux",
+    "year": 2017,
+    "genres": [
+      "Role-playing (RPG)",
+      "Strategy",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2w7i.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Shin Megami Tensei: Strange Journey Redux",
+        "year": 2017,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Persona 5 Royal: SMT Strange Journey Redux Costume & BGM Set",
+        "year": null,
+        "platforms": [],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.31
+      }
+    ]
+  },
+  "new-super-mario-bros-2": {
+    "title": "New Super Mario Bros. 2",
+    "year": 2012,
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaah.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "New Super Mario Bros. 2",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "New Super Mario Bros. 2: Gold Edition",
+        "year": 2014,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.503
+      },
+      {
+        "title": "New Super Mario Bros. 2: The Impossible Pack",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.503
+      },
+      {
+        "title": "New Super Mario Bros. 2: Nerve-Wrack Pack",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.464
+      },
+      {
+        "title": "New Super Mario Bros. 2: Gold Rush Pack",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.464
+      }
+    ]
+  },
+  "river-city-tokyo-rumble": {
+    "title": "River City: Tokyo Rumble",
+    "year": 2013,
+    "genres": [
+      "Fighting",
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ha0.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "River City: Tokyo Rumble",
+        "year": 2013,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "senran-kagura-burst": {
+    "title": "Senran Kagura Burst",
+    "year": 2012,
+    "genres": [
+      "Fighting",
+      "Platform",
+      "Hack and slash/Beat 'em up"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3rpt.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Senran Kagura Burst",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Senran Kagura Burst Re:Newal",
+        "year": 2018,
+        "platforms": [
+          "PlayStation 4",
+          "PC (Microsoft Windows)"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.409
+      },
+      {
+        "title": "Senran Kagura Burst Re:Newal - At the Seams Edition",
+        "year": null,
+        "platforms": [],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.299
+      },
+      {
+        "title": "Senran Kagura Burst Re:Newal - Nyuu Nyuu DX Pack Limited Edition",
+        "year": null,
+        "platforms": [],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.266
+      },
+      {
+        "title": "Senran Kagura Burst Re:Newal - Kagura, Naraku & Ryouki Set",
+        "year": 2018,
+        "platforms": [
+          "PlayStation 4",
+          "PC (Microsoft Windows)"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.245
+      }
+    ]
+  },
+  "super-mario-3d-land": {
+    "title": "Super Mario 3D Land",
+    "year": 2011,
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobab1.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Super Mario 3D Land",
+        "year": 2011,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Super Mario 3D World and Nintendo Land Bundle",
+        "year": 2014,
+        "platforms": [
+          "Wii U"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.299
+      }
+    ]
+  },
+  "3d-classics-kid-icarus": {
+    "title": "3D Classics: Kid Icarus",
+    "year": 2012,
+    "genres": [
+      "Platform"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3inn.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "3D Classics: Kid Icarus",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "kingdom-hearts-3d": {
+    "title": "Kingdom Hearts 3D: Dream Drop Distance",
+    "year": 2012,
+    "genres": [
+      "Role-playing (RPG)"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co318g.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Kingdom Hearts 3D: Dream Drop Distance",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Kingdom Hearts 10th Anniversary 3D+Days+Re:coded Box",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS",
+          "Nintendo DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.336
+      },
+      {
+        "title": "Kingdom Hearts 3D: Dream Drop Distance - Mark of Mastery Edition",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.321
+      }
+    ]
+  },
+  "kirby-planet-robobot": {
+    "title": "Kirby: Planet Robobot",
+    "year": 2016,
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobcm6.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Kirby: Planet Robobot",
+        "year": 2016,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "apollo-justice-ace-attorney": {
+    "title": "Apollo Justice: Ace Attorney",
+    "year": 2007,
+    "genres": [
+      "Point-and-click",
+      "Puzzle",
+      "Adventure",
+      "Visual Novel"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5z8n.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Apollo Justice: Ace Attorney",
+        "year": 2007,
+        "platforms": [
+          "Nintendo 3DS",
+          "Android",
+          "iOS",
+          "Nintendo DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Apollo Justice: Ace Attorney",
+        "year": 2024,
+        "platforms": [
+          "PlayStation 4",
+          "PC (Microsoft Windows)",
+          "PlayStation 5",
+          "Xbox One",
+          "Nintendo Switch"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.81
+      },
+      {
+        "title": "Apollo Justice: Ace Attorney 4",
+        "year": 2021,
+        "platforms": [
+          "PC (Microsoft Windows)"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.431
+      },
+      {
+        "title": "Apollo Justice: Ace Attorney Trilogy",
+        "year": 2024,
+        "platforms": [
+          "PlayStation 4",
+          "PC (Microsoft Windows)",
+          "Xbox One",
+          "Nintendo Switch"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.431
+      },
+      {
+        "title": "Phoenix Wright: Ace Attorney - Spirit of Justice: Apollo Justice - Asinine Attorney",
+        "year": 2016,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.384
+      }
+    ]
+  },
+  "shantae-and-the-pirate-s-curse": {
+    "title": "Shantae and the Pirate's Curse",
+    "year": 2014,
+    "genres": [
+      "Platform",
+      "Adventure",
+      "Indie"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b1u.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Shantae and the Pirate's Curse",
+        "year": 2014,
+        "platforms": [
+          "Google Stadia",
+          "PlayStation 4",
+          "Nintendo 3DS",
+          "PC (Microsoft Windows)",
+          "PlayStation 5",
+          "Wii U",
+          "Xbox One",
+          "Nintendo Switch"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Shantae and the Pirate's Curse: Collector's Edition",
+        "year": null,
+        "platforms": [],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.448
+      }
+    ]
+  },
+  "kirby-s-extra-epic-yarn": {
+    "title": "Kirby's Extra Epic Yarn",
+    "year": 2019,
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co69p5.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Kirby's Extra Epic Yarn",
+        "year": 2019,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "3d-classics-kirby-s-adventure": {
+    "title": "3D Classics: Kirby's Adventure",
+    "year": 2011,
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4qya.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "3D Classics: Kirby's Adventure",
+        "year": 2011,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "captain-toad-treasure-tracker": {
+    "title": "Captain Toad: Treasure Tracker",
+    "year": 2018,
+    "genres": [
+      "Platform",
+      "Puzzle"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6c65.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Captain Toad: Treasure Tracker",
+        "year": 2018,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Captain Toad Treasure Tracker",
+        "year": 2016,
+        "platforms": [
+          "Super Nintendo Entertainment System"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.81
+      },
+      {
+        "title": "Captain Toad: Treasure Tracker",
+        "year": 2014,
+        "platforms": [
+          "Wii U"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.81
+      },
+      {
+        "title": "Captain Toad: Treasure Tracker",
+        "year": 2018,
+        "platforms": [
+          "Nintendo Switch 2",
+          "Nintendo Switch"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.81
+      },
+      {
+        "title": "Captain Toad Treasure Tracker for SNES II",
+        "year": 2018,
+        "platforms": [
+          "Super Nintendo Entertainment System"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.431
+      }
+    ]
+  },
+  "fire-emblem-awakening": {
+    "title": "Fire Emblem Awakening",
+    "year": 2012,
+    "genres": [
+      "Role-playing (RPG)",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobcko.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Fire Emblem Awakening",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Fire Emblem: Awakening - Apotheosis",
+        "year": 2012,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.518
+      },
+      {
+        "title": "Fire Emblem: Awakening - Smash Pack",
+        "year": 2013,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.453
+      },
+      {
+        "title": "Fire Emblem: Awakening - Rogues Pack",
+        "year": 2013,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.453
+      },
+      {
+        "title": "Fire Emblem: Awakening - Golden Pack",
+        "year": 2013,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.453
+      }
+    ]
+  },
+  "shin-megami-tensei-iv": {
+    "title": "Shin Megami Tensei IV",
+    "year": 2013,
+    "genres": [
+      "Role-playing (RPG)",
+      "Turn-based strategy (TBS)",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n26.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Shin Megami Tensei IV",
+        "year": 2013,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Shin Megami Tensei IV: Apocalypse",
+        "year": 2016,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.54
+      },
+      {
+        "title": "Shin Megami Tensei IV & Apocalypse: Double Hero Pack",
+        "year": 2018,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.409
+      },
+      {
+        "title": "Persona 4",
+        "year": 2008,
+        "platforms": [
+          "PlayStation 3",
+          "PlayStation 2"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.299
+      },
+      {
+        "title": "Metaphor: ReFantazio: Shin Megami Tensei IV Samurai Garb (7), Battle BGM & Battle Jingle Set",
+        "year": 2026,
+        "platforms": [
+          "Nintendo Switch 2"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.215
+      }
+    ]
+  },
+  "ocarina-of-time-3d": {
+    "title": "The Legend of Zelda: Ocarina of Time 3D",
+    "year": 2011,
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co600u.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "The Legend of Zelda: Ocarina of Time 3D",
+        "year": 2011,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "The Legend of Zelda: Ocarina of Time 3D Randomizer",
+        "year": 2021,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.44
+      },
+      {
+        "title": "The Legend of Zelda Ocarina of Time 3D: First Edition",
+        "year": 2011,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.409
+      }
+    ]
+  },
+  "majora-s-mask-3d": {
+    "title": "The Legend of Zelda: Majora's Mask 3D",
+    "year": 2015,
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9x9.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "The Legend of Zelda: Majora's Mask 3D",
+        "year": 2015,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Majora's Mask 3D Randomizer",
+        "year": 2024,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.54
+      },
+      {
+        "title": "Project Restoration",
+        "year": 2019,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.482
+      },
+      {
+        "title": "The Legend of Zelda: Majora's Mask 3D - Special Edition",
+        "year": 2015,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.384
+      },
+      {
+        "title": "The Legend of Zelda: Majora's Mask 3D - Limited Edition",
+        "year": 2015,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.384
+      }
+    ]
+  },
+  "bye-bye-boxboy": {
+    "title": "Bye-Bye Boxboy!",
+    "year": 2017,
+    "genres": [
+      "Platform",
+      "Puzzle"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co230l.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Bye-Bye Boxboy!",
+        "year": 2017,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "monster-hunter-4-ultimate": {
+    "title": "Monster Hunter 4 Ultimate",
+    "year": 2014,
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gkk.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Monster Hunter 4 Ultimate",
+        "year": 2014,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "mario-y-luigi-paper-jam": {
+    "title": "Mario & Luigi: Paper Jam",
+    "year": 2015,
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ahr.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Mario & Luigi: Paper Jam",
+        "year": 2015,
+        "platforms": [
+          "Nintendo 3DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      }
+    ]
+  },
+  "ghost-trick-phantom-detective": {
+    "title": "Ghost Trick: Phantom Detective",
+    "year": 2010,
+    "genres": [
+      "Point-and-click",
+      "Puzzle",
+      "Adventure"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yj9.jpg",
+    "source": "igdb",
+    "confidence": 0.92,
+    "candidates": [
+      {
+        "title": "Ghost Trick: Phantom Detective",
+        "year": 2010,
+        "platforms": [
+          "iOS",
+          "Nintendo DS"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.92
+      },
+      {
+        "title": "Ghost Trick: Phantom Detective",
+        "year": 2023,
+        "platforms": [
+          "PlayStation 4",
+          "Android",
+          "PC (Microsoft Windows)",
+          "iOS",
+          "Xbox One",
+          "Nintendo Switch"
+        ],
+        "regions": [],
+        "source": "igdb",
+        "confidence": 0.81
+      }
+    ]
+  }
+}

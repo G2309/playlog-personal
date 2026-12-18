@@ -9,7 +9,7 @@
     "preview": "astro preview",
     "export": "astro build",
     "add": "node scripts/add.mjs",
-    "metadata": "node scripts/metadata.mjs"
+    "metadata": "node --env-file-if-exists=.env scripts/metadata.mjs"
   },
   "dependencies": {
     "astro": "7.5.1"

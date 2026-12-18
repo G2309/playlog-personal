@@ -9,7 +9,7 @@ import { createTheGamesDbClient } from './lib/thegamesdb.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const GAMES_PATH = path.join(ROOT, 'games.json');
 const METADATA_PATH = path.join(ROOT, 'metadata.json');
-const REQUIRED_ENV = ['IGDB_CLIENT_ID', 'IGDB_CLIENT_SECRET', 'THEGAMESDB_API_KEY'];
+const REQUIRED_ENV = ['IGDB_CLIENT_ID', 'IGDB_CLIENT_SECRET'];
 const CLOSE_MARGIN = 0.06;
 
 function readEnv() {
@@ -24,8 +24,7 @@ function readEnv() {
 function missingEnvNames(env) {
   const mapping = {
     IGDB_CLIENT_ID: env.igdbClientId,
-    IGDB_CLIENT_SECRET: env.igdbClientSecret,
-    THEGAMESDB_API_KEY: env.theGamesDbApiKey
+    IGDB_CLIENT_SECRET: env.igdbClientSecret
   };
   return REQUIRED_ENV.filter((name) => !mapping[name]);
 }
@@ -96,13 +95,15 @@ async function processGame(game, clients, steamGridClient) {
     console.error(`IGDB falló para ${game.id}: ${error.message}`);
   }
 
-  try {
-    const candidates = await clients.theGamesDb.search(title);
-    for (const candidate of candidates) {
-      scored.push({ candidate, result: scoreCandidate(searchGame, candidate) });
+  if (clients.theGamesDb) {
+    try {
+      const candidates = await clients.theGamesDb.search(title);
+      for (const candidate of candidates) {
+        scored.push({ candidate, result: scoreCandidate(searchGame, candidate) });
+      }
+    } catch (error) {
+      console.error(`TheGamesDB falló para ${game.id}: ${error.message}`);
     }
-  } catch (error) {
-    console.error(`TheGamesDB falló para ${game.id}: ${error.message}`);
   }
 
   if (scored.length === 0) {
@@ -149,6 +150,10 @@ async function main() {
     return;
   }
 
+  if (!env.theGamesDbApiKey) {
+    console.warn('THEGAMESDB_API_KEY no definida: se omite TheGamesDB.');
+  }
+
   if (!env.steamGridDbApiKey) {
     console.warn('STEAMGRIDDB_API_KEY no definida: se omite el arte alternativo.');
   }
@@ -164,7 +169,7 @@ async function main() {
 
   const clients = {
     igdb: createIgdbClient(env.igdbClientId, env.igdbClientSecret),
-    theGamesDb: createTheGamesDbClient(env.theGamesDbApiKey)
+    theGamesDb: env.theGamesDbApiKey ? createTheGamesDbClient(env.theGamesDbApiKey) : null
   };
   const steamGridClient = env.steamGridDbApiKey
     ? createSteamGridDbClient(env.steamGridDbApiKey)
